@@ -53,7 +53,7 @@ GEM
     fiber-storage (1.0.1)
     formatador (1.2.3)
       reline
-    guard (2.20.1)
+    guard (2.21.0)
       formatador (>= 0.2.4)
       listen (>= 2.7, < 4.0)
       logger (~> 1.6)
