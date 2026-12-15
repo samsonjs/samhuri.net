@@ -43,7 +43,7 @@ jobs:
     # actually runs.
     runs-on: docker
     container:
-      image: docker.io/library/ruby:4.0
+      image: docker.io/library/ruby:4.1.0
       volumes:
         - /home/forgejo-runner/cache/samhuri.net-gems:/gems
     timeout-minutes: 20
@@ -73,7 +73,7 @@ jobs:
     name: Lint workflows
     runs-on: docker
     container:
-      image: docker.io/library/ruby:4.0
+      image: docker.io/library/ruby:4.1.0
     timeout-minutes: 5
     steps:
       - name: Check out
